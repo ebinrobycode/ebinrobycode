@@ -234,15 +234,32 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
 </picture>
 
 <p align="center">
-  <a href="mailto:ebin.official@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  <a href="mailto:ebin.official@gmail.com" title="Email">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icon-email-dark-r3.svg">
+      <img src="assets/icon-email-light-r3.svg" alt="Email" width="78" height="78">
+    </picture>
   </a>
-  <a href="https://www.linkedin.com/in/ebin-roby/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ebin-roby/" title="LinkedIn">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icon-linkedin-dark-r3.svg">
+      <img src="assets/icon-linkedin-light-r3.svg" alt="LinkedIn" width="78" height="78">
+    </picture>
   </a>
-  <a href="https://github.com/ebinrobycode">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  &nbsp;
+  <a href="https://github.com/ebinrobycode" title="GitHub">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icon-github-dark-r3.svg">
+      <img src="assets/icon-github-light-r3.svg" alt="GitHub" width="78" height="78">
+    </picture>
   </a>
+</p>
+
+<p align="center">
+  <a href="mailto:ebin.official@gmail.com">ebin.official@gmail.com</a> ·
+  <a href="https://www.linkedin.com/in/ebin-roby/">linkedin.com/in/ebin-roby</a> ·
+  <a href="https://github.com/ebinrobycode">github.com/ebinrobycode</a>
 </p>
 
 <p align="center"><sub>Vibe coder — AI writes the draft, I ship the product.</sub></p>
