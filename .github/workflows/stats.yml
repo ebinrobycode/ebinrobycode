@@ -30,7 +30,7 @@ jobs:
           STAMP=$(date -u +%Y%m%d)
           node assets/gh-stats.mjs "${{ github.repository_owner }}" "$STAMP"
           # grep exits 1 when nothing is stale, which is not a failure here.
-          ls assets/gh-stats-*.svg | { grep -v -- "-$STAMP.svg" || true; } | xargs -r rm --| grep -v -- "-$STAMP.svg" | xargs -r rm --
+          ls assets/gh-stats-*.svg | { grep -v -- "-$STAMP.svg" || true; } | xargs -r rm --
           sed -i -E "s|assets/gh-stats-(light\|dark)-[0-9a-zA-Z]+\.svg|assets/gh-stats-\1-$STAMP.svg|g" README.md
 
       - name: Commit it if it changed
