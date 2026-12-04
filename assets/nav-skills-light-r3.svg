@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 40" width="88" height="40" role="img" aria-label="Skills">
+  <title>Skills</title>
+  <rect x="1" y="1" width="86" height="38" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="1" y="1" width="86" height="38" rx="10" fill="none" stroke="#1a7f37" stroke-width="1.5"
+        stroke-dasharray="252" stroke-dashoffset="252" opacity="0.85">
+    <animate attributeName="stroke-dashoffset" values="252;0;0;252"
+             keyTimes="0;0.3;0.85;1" dur="12s" begin="0.6s" calcMode="spline"
+             keySplines="0.22 1 0.36 1;0 0 1 1;0.4 0 1 1" repeatCount="indefinite"/>
+  </rect>
+  <text x="44" y="25" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f2328"
+        text-anchor="middle" textLength="48" lengthAdjust="spacing">Skills</text>
+</svg>

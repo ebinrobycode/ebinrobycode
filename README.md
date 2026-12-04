@@ -4,12 +4,12 @@
 </picture>
 
 <p align="center">
-  <a href="#vibe-coding"><b>Vibe coding &amp; AI automation</b></a> ·
-  <a href="#projects">Projects</a> ·
-  <a href="#skills">Skills</a> ·
-  <a href="#beyond-code">Beyond code</a> ·
-  <a href="#activity">Activity</a> ·
-  <a href="#contact">Contact</a>
+  <a href="#vibe-coding"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-vibe-dark-r3.svg"><img src="assets/nav-vibe-light-r3.svg" alt="Vibe coding and AI automation" width="200" height="32"></picture></a>
+  <a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-projects-dark-r3.svg"><img src="assets/nav-projects-light-r3.svg" alt="Projects" width="83" height="32"></picture></a>
+  <a href="#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-skills-dark-r3.svg"><img src="assets/nav-skills-light-r3.svg" alt="Skills" width="70" height="32"></picture></a>
+  <a href="#beyond-code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-beyond-dark-r3.svg"><img src="assets/nav-beyond-light-r3.svg" alt="Beyond code" width="104" height="32"></picture></a>
+  <a href="#activity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-activity-dark-r3.svg"><img src="assets/nav-activity-light-r3.svg" alt="Activity" width="83" height="32"></picture></a>
+  <a href="#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-contact-dark-r3.svg"><img src="assets/nav-contact-light-r3.svg" alt="Contact" width="80" height="32"></picture></a>
 </p>
 
 <picture>

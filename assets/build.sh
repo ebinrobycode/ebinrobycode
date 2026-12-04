@@ -443,3 +443,36 @@ mkicon icon-linkedin "LinkedIn" "#0a66c2" \
   '<g fill="#0a66c2"><rect x="1" y="1" width="46" height="46" rx="7"/></g><g fill="#ffffff"><circle cx="13" cy="14" r="4"/><rect x="9.5" y="20" width="7" height="19"/><path d="M22 20h6.7v2.7h.1c.9-1.6 3.2-3.3 6.6-3.3 7 0 8.3 4.4 8.3 10.2V39h-7v-8.3c0-2 0-4.6-2.9-4.6s-3.4 2.2-3.4 4.4V39h-7z"/></g>'
 mkicon icon-github "GitHub" "__FG__" \
   '<path fill="__FG__" d="M24 1C11.3 1 1 11.3 1 24c0 10.2 6.6 18.8 15.7 21.8 1.2.2 1.6-.5 1.6-1.1v-4c-6.4 1.4-7.7-3.1-7.7-3.1-1-2.7-2.5-3.4-2.5-3.4-2.1-1.4.2-1.4.2-1.4 2.3.2 3.5 2.4 3.5 2.4 2.1 3.5 5.4 2.5 6.7 1.9.2-1.5.8-2.5 1.5-3.1-5.1-.6-10.5-2.6-10.5-11.4 0-2.5.9-4.6 2.4-6.2-.2-.6-1-3 .2-6.2 0 0 1.9-.6 6.3 2.4 1.8-.5 3.8-.8 5.7-.8s3.9.3 5.7.8c4.4-3 6.3-2.4 6.3-2.4 1.2 3.2.5 5.6.2 6.2 1.5 1.6 2.4 3.7 2.4 6.2 0 8.8-5.4 10.8-10.5 11.4.8.7 1.6 2.1 1.6 4.3v6.4c0 .6.4 1.3 1.6 1.1C40.4 42.8 47 34.2 47 24 47 11.3 36.7 1 24 1z"/>'
+
+# ───────────────────────────── nav buttons ─────────────────────────────
+# One SVG per button so each keeps its own anchor link.
+mknav () {  # mknav <stem> <label> <width> <textLength> <primary 0|1> <delay>
+  local stem="$1" label="$2" w="$3" tl="$4" primary="$5" delay="$6"
+  local fill stroke tcolor
+  if [ "$primary" = 1 ]; then
+    fill="__A1__"; stroke="__A1__"; tcolor="#ffffff"
+  else
+    fill="__BG2__"; stroke="__GRID__"; tcolor="__FG__"
+  fi
+  cat > "$TPL/n.svg" <<EOF
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 $w 40" width="$w" height="40" role="img" aria-label="$label">
+  <title>$label</title>
+  <rect x="1" y="1" width="$((w - 2))" height="38" rx="10" fill="$fill" stroke="$stroke" stroke-width="1.5"/>
+  <rect x="1" y="1" width="$((w - 2))" height="38" rx="10" fill="none" stroke="__A2__" stroke-width="1.5"
+        stroke-dasharray="$((w * 2 + 76))" stroke-dashoffset="$((w * 2 + 76))" opacity="0.85">
+    <animate attributeName="stroke-dashoffset" values="$((w * 2 + 76));0;0;$((w * 2 + 76))"
+             keyTimes="0;0.3;0.85;1" dur="12s" begin="$delay" calcMode="spline"
+             keySplines="0.22 1 0.36 1;0 0 1 1;0.4 0 1 1" repeatCount="indefinite"/>
+  </rect>
+  <text x="$((w / 2))" y="25" font-family="$FONT" font-size="15" font-weight="600" fill="$tcolor"
+        text-anchor="middle" textLength="$tl" lengthAdjust="spacing">$label</text>
+</svg>
+EOF
+  emit "$stem" "$TPL/n.svg"
+}
+mknav nav-vibe     "Vibe coding &amp; AI automation" 250 208 1 0s
+mknav nav-projects "Projects"                        104  64 0 0.3s
+mknav nav-skills   "Skills"                           88  48 0 0.6s
+mknav nav-beyond   "Beyond code"                     130  90 0 0.9s
+mknav nav-activity "Activity"                        104  64 0 1.2s
+mknav nav-contact  "Contact"                         100  60 0 1.5s

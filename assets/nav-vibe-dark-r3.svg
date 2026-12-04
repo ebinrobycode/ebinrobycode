@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 40" width="250" height="40" role="img" aria-label="Vibe coding &amp; AI automation">
+  <title>Vibe coding &amp; AI automation</title>
+  <rect x="1" y="1" width="248" height="38" rx="10" fill="#58a6ff" stroke="#58a6ff" stroke-width="1.5"/>
+  <rect x="1" y="1" width="248" height="38" rx="10" fill="none" stroke="#3fb950" stroke-width="1.5"
+        stroke-dasharray="576" stroke-dashoffset="576" opacity="0.85">
+    <animate attributeName="stroke-dashoffset" values="576;0;0;576"
+             keyTimes="0;0.3;0.85;1" dur="12s" begin="0s" calcMode="spline"
+             keySplines="0.22 1 0.36 1;0 0 1 1;0.4 0 1 1" repeatCount="indefinite"/>
+  </rect>
+  <text x="125" y="25" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#ffffff"
+        text-anchor="middle" textLength="208" lengthAdjust="spacing">Vibe coding &amp; AI automation</text>
+</svg>

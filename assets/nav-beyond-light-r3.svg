@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 40" width="130" height="40" role="img" aria-label="Beyond code">
+  <title>Beyond code</title>
+  <rect x="1" y="1" width="128" height="38" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="1" y="1" width="128" height="38" rx="10" fill="none" stroke="#1a7f37" stroke-width="1.5"
+        stroke-dasharray="336" stroke-dashoffset="336" opacity="0.85">
+    <animate attributeName="stroke-dashoffset" values="336;0;0;336"
+             keyTimes="0;0.3;0.85;1" dur="12s" begin="0.9s" calcMode="spline"
+             keySplines="0.22 1 0.36 1;0 0 1 1;0.4 0 1 1" repeatCount="indefinite"/>
+  </rect>
+  <text x="65" y="25" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f2328"
+        text-anchor="middle" textLength="90" lengthAdjust="spacing">Beyond code</text>
+</svg>
