@@ -8,7 +8,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 PAD=40
-VER=r6   # bump on every rebuild: camo caches images by URL
+VER=r7   # bump on every rebuild: camo caches images by URL
 
 emit () {  # emit <outfile-stem> <template-file>
   local stem="$1" tpl="$2"
@@ -459,10 +459,10 @@ mkicon () {  # mkicon <stem> <label> <brand-colour> <icon-markup>
 EOF
   emit "$stem" "$TPL/i.svg"
 }
-mkicon icon-email "Email" "__FG__" \
-  '<g fill="none" stroke="__FG__" stroke-width="3.4" stroke-linejoin="round"><rect x="1" y="6" width="46" height="36" rx="4"/><path d="M3 10 24 26 45 10"/></g>'
-mkicon icon-linkedin "LinkedIn" "__FG__" \
-  '<g fill="__FG__"><rect x="1" y="1" width="46" height="46" rx="7"/></g><g fill="__BG__"><circle cx="13" cy="14" r="4"/><rect x="9.5" y="20" width="7" height="19"/><path d="M22 20h6.7v2.7h.1c.9-1.6 3.2-3.3 6.6-3.3 7 0 8.3 4.4 8.3 10.2V39h-7v-8.3c0-2 0-4.6-2.9-4.6s-3.4 2.2-3.4 4.4V39h-7z"/></g>'
+mkicon icon-email "Email" "#d14836" \
+  '<g fill="none" stroke="#d14836" stroke-width="3.4" stroke-linejoin="round"><rect x="1" y="6" width="46" height="36" rx="4"/><path d="M3 10 24 26 45 10"/></g>'
+mkicon icon-linkedin "LinkedIn" "#0a66c2" \
+  '<g fill="#0a66c2"><rect x="1" y="1" width="46" height="46" rx="7"/></g><g fill="#ffffff"><circle cx="13" cy="14" r="4"/><rect x="9.5" y="20" width="7" height="19"/><path d="M22 20h6.7v2.7h.1c.9-1.6 3.2-3.3 6.6-3.3 7 0 8.3 4.4 8.3 10.2V39h-7v-8.3c0-2 0-4.6-2.9-4.6s-3.4 2.2-3.4 4.4V39h-7z"/></g>'
 mkicon icon-github "GitHub" "__FG__" \
   '<path fill="__FG__" d="M24 1C11.3 1 1 11.3 1 24c0 10.2 6.6 18.8 15.7 21.8 1.2.2 1.6-.5 1.6-1.1v-4c-6.4 1.4-7.7-3.1-7.7-3.1-1-2.7-2.5-3.4-2.5-3.4-2.1-1.4.2-1.4.2-1.4 2.3.2 3.5 2.4 3.5 2.4 2.1 3.5 5.4 2.5 6.7 1.9.2-1.5.8-2.5 1.5-3.1-5.1-.6-10.5-2.6-10.5-11.4 0-2.5.9-4.6 2.4-6.2-.2-.6-1-3 .2-6.2 0 0 1.9-.6 6.3 2.4 1.8-.5 3.8-.8 5.7-.8s3.9.3 5.7.8c4.4-3 6.3-2.4 6.3-2.4 1.2 3.2.5 5.6.2 6.2 1.5 1.6 2.4 3.7 2.4 6.2 0 8.8-5.4 10.8-10.5 11.4.8.7 1.6 2.1 1.6 4.3v6.4c0 .6.4 1.3 1.6 1.1C40.4 42.8 47 34.2 47 24 47 11.3 36.7 1 24 1z"/>'
 
