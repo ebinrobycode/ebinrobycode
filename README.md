@@ -1,39 +1,57 @@
-<h1 align="center">Ebin Roby</h1>
-
-<p align="center">
-  Computer engineer building end-to-end systems — trained models, the APIs around them,<br>
-  and interfaces people can actually use.
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="Ebin Roby — machine learning, full-stack and AI automation" width="100%">
+</picture>
 
 <p align="center">
   <a href="#projects">Projects</a> ·
+  <a href="#ai-in-the-loop">AI in the loop</a> ·
   <a href="#skills">Skills</a> ·
   <a href="#beyond-code">Beyond code</a> ·
   <a href="#contact">Contact</a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
-</p>
-
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark.svg">
+  <img src="assets/marquee-light.svg" alt="Python, scikit-learn, FastAPI, Django, React, Node.js, OpenAI, Anthropic, Gemini, Power BI, prompt engineering, workflow automation" width="100%">
+</picture>
 
 ### About
 
-Diploma in Computer Software Engineering, with a focus on machine learning,
-backend development and cybersecurity. I like problems where the work isn't
-finished until someone can actually use the result — so most of my projects go
-all the way from a dataset to a deployed API to a working interface.
+Diploma in Computer Software Engineering, focused on machine learning, backend
+development and cybersecurity. I like problems where the work isn't finished
+until someone can actually use the result — so most of my projects run the whole
+way from a dataset to a deployed API to a working interface.
 
 Outside the editor I've led a six-person AI/ML team, run Generative AI workshops
 in six government schools, and served as a Cyber Security Ambassador under the
 Superintendent of Police, Thrissur.
+
+---
+
+<h3 id="ai-in-the-loop">AI in the loop</h3>
+
+I build **with** AI, and I build **things that use** AI — two different skills,
+and I care about both.
+
+**Shipping with AI assistance.** I prototype fast with AI in the loop — vibe-code
+the first version, then read every line, test it, and harden what survives.
+The judgement is in knowing which parts need rewriting: in
+[Orbit](https://github.com/ebinrobycode/orbit-ai-workspace) the streaming parser
+and the credential handling are hand-written and tested precisely because that's
+where generated code quietly gets things wrong.
+
+**Building AI into products.** Multi-provider LLM integration (OpenAI, Anthropic,
+Gemini, OpenRouter) behind a single interface, streaming responses over SSE with
+real cancellation, and keys that never reach the browser — see
+[Orbit](https://github.com/ebinrobycode/orbit-ai-workspace) and
+[AI Service Hub](https://github.com/ebinrobycode/ai-service-hub).
+
+**Automation.** Report pipelines that regenerate themselves from saved metrics
+([mushroom-classification](https://github.com/ebinrobycode/mushroom-classification)
+rebuilds its PDF and every chart from one command), scripted data and build
+workflows, and prompt plumbing designed so a model's output is validated before
+anything downstream trusts it.
 
 ---
 
@@ -46,14 +64,14 @@ Scores employee turnover risk as Low / Moderate / High and explains the drivers 
 `scikit-learn` `FastAPI` `pandas`
 
 **[Mushroom Classification](https://github.com/ebinrobycode/mushroom-classification)**
-Edible vs. poisonous prediction from physical characteristics. Bernoulli Naive Bayes at **99.25% test accuracy**, ROC-AUC 0.9998, benchmarked against Multinomial NB, Gaussian NB and a Decision Tree. Generates its own PDF report and charts.
+Edible vs. poisonous prediction from physical characteristics. Bernoulli Naive Bayes at **99.25% test accuracy**, ROC-AUC 0.9998, benchmarked against Multinomial NB, Gaussian NB and a Decision Tree. Regenerates its own PDF report and charts.
 `scikit-learn` `FastAPI` `ReportLab`
 
 **[Face Finder](https://github.com/ebinrobycode/face-detection)**
 Face detection on uploaded photos using OpenCV's YuNet ONNX detector, with confidence-labelled boxes and tuneable thresholds. Detection logic kept out of the UI layer and unit-tested.
 `OpenCV` `Streamlit` `ONNX`
 
-#### 🧩 Full-stack
+#### 🧩 Full-stack & AI
 
 **[Orbit — local AI workspace](https://github.com/ebinrobycode/orbit-ai-workspace)**
 A **zero-dependency** Node.js server unifying chat, image and video generation across five AI providers. Hand-written streaming SSE parser that survives chunk-split frames, CRLF and UTF-8 characters split mid-byte; three provider wire formats normalised behind one interface; CSP, Host/Origin checks, session-token CSRF protection, atomic `0600` credential storage and real upstream cancellation.
@@ -93,17 +111,17 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
 
 **ML & data** — scikit-learn · pandas · NumPy · Matplotlib · Seaborn · OpenCV · cross-validation, ROC-AUC and confusion-matrix evaluation · feature engineering · leakage-safe pipelines
 
-**Backend** — FastAPI · Django · Express · Node.js standard library · REST and OpenAPI design · server-sent events · authentication and role-based access
+**AI & automation** — OpenAI, Anthropic and Gemini APIs · multi-provider adapters · streaming (SSE) responses and cancellation · prompt engineering · AI-assisted development workflows · scripted report and build pipelines
 
-**Frontend** — React 19 · React Router · Vite · Tailwind CSS · Framer Motion · Recharts · HTML5 Canvas
+**Backend** — FastAPI · Django · Express · Node.js standard library · REST and OpenAPI design · authentication and role-based access
 
-**AI integration** — OpenAI, Anthropic and Gemini APIs · streaming responses · multi-provider adapters
+**Frontend** — React 19 · React Router · Vite · Tailwind CSS · Framer Motion · Recharts · HTML5 Canvas · animated SVG
 
 **Data & BI** — Power BI · DAX measure design · data modelling · report design
 
 **Security** — Google Cybersecurity Certificate · ethical hacking fundamentals · secure-by-default web server design (CSP, CSRF, DNS-rebinding protection)
 
-**Tools** — Git · GitHub · VS Code · Streamlit · SQLite · SQL · MS Office · Google Workspace
+**Tools** — Git · GitHub · VS Code · Streamlit · SQLite · MS Office · Google Workspace
 
 ---
 
@@ -141,4 +159,4 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
   </a>
 </p>
 
-<p align="center"><sub>Kodakara, Thrissur, Kerala · open to opportunities in ML, backend and full-stack development</sub></p>
+<p align="center"><sub>Kodakara, Thrissur, Kerala · open to opportunities in ML, backend, full-stack and AI automation</sub></p>
