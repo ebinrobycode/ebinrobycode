@@ -40,8 +40,15 @@ for (const r of own) {
   } catch { /* a repo may disappear mid-run; its languages simply don't count */ }
 }
 const total = Object.values(bytes).reduce((a, b) => a + b, 0) || 1;
-const top = Object.entries(bytes).sort((a, b) => b[1] - a[1]).slice(0, 6)
-  .map(([name, n]) => ({ name, pct: (n / total) * 100 }));
+
+// Ranked by how many projects a language leads, not by bytes: byte counts are
+// dominated by vendored and generated front-end assets, which misrepresents
+// what the work is actually about.
+const byProject = {};
+for (const r of own) if (r.language) byProject[r.language] = (byProject[r.language] || 0) + 1;
+const projects = Object.values(byProject).reduce((a, b) => a + b, 0) || 1;
+const top = Object.entries(byProject).sort((a, b) => b[1] - a[1]).slice(0, 6)
+  .map(([name, n]) => ({ name, n, pct: (n / projects) * 100 }));
 
 const PALETTE = {
   light: { BG2: "#f6f8fa", FG: "#1f2328", MUTED: "#656d76", A1: "#0969da", A2: "#1a7f37", GRID: "#d0d7de" },
@@ -71,7 +78,7 @@ const card = (t) => {
     const w = Math.max(2, Math.round((l.pct / 100) * 380));
     return `
     <text x="450" y="${92 + i * 29}" font-size="13" fill="${c.FG}">${esc(l.name)}</text>
-    <text x="860" y="${92 + i * 29}" font-size="12.5" fill="${c.MUTED}" text-anchor="end">${l.pct.toFixed(1)}%</text>
+    <text x="860" y="${92 + i * 29}" font-size="12.5" fill="${c.MUTED}" text-anchor="end">${l.n} project${l.n === 1 ? "" : "s"}</text>
     <rect x="450" y="${98 + i * 29}" width="410" height="6" rx="3" fill="${c.GRID}" opacity="0.55"/>
     <rect x="450" y="${98 + i * 29}" width="0" height="6" rx="3" fill="url(#bar)">
       <animate attributeName="width" from="0" to="${w}" dur="1.1s" begin="${0.1 * i}s"
@@ -90,7 +97,7 @@ const card = (t) => {
   <rect x="0.5" y="0.5" width="899" height="${h - 1}" rx="14" fill="${c.BG2}" stroke="${c.GRID}"/>
   <g font-family="${FONT}">
     <text x="40" y="34" font-size="12.5" font-weight="600" fill="${c.MUTED}" letter-spacing="1.6">GITHUB AT A GLANCE</text>
-    <text x="450" y="34" font-size="12.5" font-weight="600" fill="${c.MUTED}" letter-spacing="1.6">CODE BY LANGUAGE</text>
+    <text x="450" y="34" font-size="12.5" font-weight="600" fill="${c.MUTED}" letter-spacing="1.6">PROJECTS BY LANGUAGE</text>
     ${rows}${bars}
     <text x="40" y="${h - 14}" font-size="11.5" fill="${c.MUTED}">Rebuilt daily from the GitHub API · last run ${new Date().toISOString().slice(0, 10)}</text>
   </g>
