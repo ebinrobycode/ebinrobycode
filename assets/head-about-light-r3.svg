@@ -2,13 +2,13 @@
   <title>About</title>
   <defs>
     <linearGradient id="hl" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#3fb950"/>
+      <stop offset="0" stop-color="#0969da"/><stop offset="1" stop-color="#1a7f37"/>
     </linearGradient>
   </defs>
-  <rect x="40" y="18" width="4" height="22" rx="2" fill="url(#hl)"/>
-  <text x="60" y="38" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#e6edf3"
+  <rect x="2" y="18" width="4" height="22" rx="2" fill="url(#hl)"/>
+  <text x="22" y="38" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#1f2328"
         textLength="78" lengthAdjust="spacing">About</text>
-  <rect x="60" y="47" width="0" height="3" rx="1.5" fill="url(#hl)">
+  <rect x="22" y="47" width="0" height="3" rx="1.5" fill="url(#hl)">
     <animate attributeName="width" values="0;78;78;0" keyTimes="0;0.14;0.93;1" dur="13s"
              calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1;0.4 0 1 1" repeatCount="indefinite"/>
   </rect>

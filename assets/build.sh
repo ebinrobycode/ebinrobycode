@@ -8,7 +8,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 PAD=40
-VER=r2   # bump on every rebuild: camo caches images by URL
+VER=r3   # bump on every rebuild: camo caches images by URL
 
 emit () {  # emit <outfile-stem> <template-file>
   local stem="$1" tpl="$2"
@@ -151,10 +151,10 @@ mkhead () {
       <stop offset="0" stop-color="__A1__"/><stop offset="1" stop-color="__A2__"/>
     </linearGradient>
   </defs>
-  <rect x="__PAD__" y="18" width="4" height="22" rx="2" fill="url(#hl)"/>
-  <text x="60" y="38" font-family="$FONT" font-size="26" font-weight="700" fill="__FG__"
+  <rect x="2" y="18" width="4" height="22" rx="2" fill="url(#hl)"/>
+  <text x="22" y="38" font-family="$FONT" font-size="26" font-weight="700" fill="__FG__"
         textLength="$tl" lengthAdjust="spacing">$title</text>
-  <rect x="60" y="47" width="0" height="3" rx="1.5" fill="url(#hl)">
+  <rect x="22" y="47" width="0" height="3" rx="1.5" fill="url(#hl)">
     <animate attributeName="width" values="0;$tl;$tl;0" keyTimes="0;0.14;0.93;1" dur="13s"
              calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1;0.4 0 1 1" repeatCount="indefinite"/>
   </rect>
@@ -191,10 +191,10 @@ mkcat () {
     <g transform="translate($ix,11)" fill="none" stroke="__A1__" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       $icon
     </g>
-    <text x="76" y="30" font-family="$FONT" font-size="17" font-weight="600" fill="__FG__"
+    <text x="38" y="30" font-family="$FONT" font-size="17" font-weight="600" fill="__FG__"
           textLength="$tl" lengthAdjust="spacing">$title</text>
-    <rect x="$((96 + tl))" y="22" width="0" height="2" rx="1" fill="url(#cl)">
-      <animate attributeName="width" values="0;$((760 - tl));$((760 - tl));0" keyTimes="0;0.18;0.92;1" dur="13s"
+    <rect x="$((58 + tl))" y="22" width="0" height="2" rx="1" fill="url(#cl)">
+      <animate attributeName="width" values="0;$((798 - tl));$((798 - tl));0" keyTimes="0;0.18;0.92;1" dur="13s"
                calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1;0.4 0 1 1" repeatCount="indefinite"/>
     </rect>
   </g>
@@ -202,15 +202,15 @@ mkcat () {
     <g transform="translate($ix,4) scale(1.5)" fill="none" stroke="__A1__" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       $icon
     </g>
-    <text x="96" y="34" font-family="$FONT" font-size="27" font-weight="600" fill="__FG__">$title</text>
+    <text x="58" y="34" font-family="$FONT" font-size="27" font-weight="600" fill="__FG__">$title</text>
   </g>
 </svg>
 EOF
   emit "$stem" "$TPL/c.svg"
 }
-mkcat cat-ml    "Machine learning" 136 '<circle cx="11" cy="12" r="3.2"/><circle cx="23" cy="5" r="2.6"/><circle cx="23" cy="19" r="2.6"/><path d="M13.8 10.4 20.4 6.4M13.8 13.6 20.4 17.6"/>' 32
-mkcat cat-stack "Full-stack and AI" 146 '<rect x="5" y="4" width="22" height="6" rx="2"/><rect x="5" y="14" width="22" height="6" rx="2"/><path d="M9 7h.01M9 17h.01"/>' 35
-mkcat cat-data  "Front-end and data" 156 '<rect x="5" y="5" width="22" height="16" rx="2.5"/><path d="M10 16v-4M16 16v-7M22 16v-2"/>' 35
+mkcat cat-ml    "Machine learning" 136 '<circle cx="11" cy="12" r="3.2"/><circle cx="23" cy="5" r="2.6"/><circle cx="23" cy="19" r="2.6"/><path d="M13.8 10.4 20.4 6.4M13.8 13.6 20.4 17.6"/>' -6
+mkcat cat-stack "Full-stack and AI" 146 '<rect x="5" y="4" width="22" height="6" rx="2"/><rect x="5" y="14" width="22" height="6" rx="2"/><path d="M9 7h.01M9 17h.01"/>' -3
+mkcat cat-data  "Front-end and data" 156 '<rect x="5" y="5" width="22" height="16" rx="2.5"/><path d="M10 16v-4M16 16v-7M22 16v-2"/>' -3
 
 # ─────────────────────────────── marquee ───────────────────────────────
 ROW="&#160;&#160;Python  ·  scikit-learn  ·  FastAPI  ·  Django  ·  React  ·  Node.js  ·  OpenAI  ·  Anthropic  ·  Gemini  ·  Power BI  ·  prompt engineering  ·  workflow automation  ·  "
@@ -414,4 +414,4 @@ cat > "$TPL/footer.svg" <<EOF
 </svg>
 EOF
 emit footer "$TPL/footer.svg"
-echo "built: $(ls *-r2.svg | wc -l) files"
+echo "built: $(ls *-$VER.svg | wc -l) files"

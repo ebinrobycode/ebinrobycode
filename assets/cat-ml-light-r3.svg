@@ -11,20 +11,20 @@
     </style>
   </defs>
   <g class="wide">
-    <g transform="translate(32,11)" fill="none" stroke="#0969da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(-6,11)" fill="none" stroke="#0969da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="11" cy="12" r="3.2"/><circle cx="23" cy="5" r="2.6"/><circle cx="23" cy="19" r="2.6"/><path d="M13.8 10.4 20.4 6.4M13.8 13.6 20.4 17.6"/>
     </g>
-    <text x="76" y="30" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328"
+    <text x="38" y="30" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328"
           textLength="136" lengthAdjust="spacing">Machine learning</text>
-    <rect x="232" y="22" width="0" height="2" rx="1" fill="url(#cl)">
-      <animate attributeName="width" values="0;624;624;0" keyTimes="0;0.18;0.92;1" dur="13s"
+    <rect x="194" y="22" width="0" height="2" rx="1" fill="url(#cl)">
+      <animate attributeName="width" values="0;662;662;0" keyTimes="0;0.18;0.92;1" dur="13s"
                calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1;0.4 0 1 1" repeatCount="indefinite"/>
     </rect>
   </g>
   <g class="narrow">
-    <g transform="translate(32,4) scale(1.5)" fill="none" stroke="#0969da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(-6,4) scale(1.5)" fill="none" stroke="#0969da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="11" cy="12" r="3.2"/><circle cx="23" cy="5" r="2.6"/><circle cx="23" cy="19" r="2.6"/><path d="M13.8 10.4 20.4 6.4M13.8 13.6 20.4 17.6"/>
     </g>
-    <text x="96" y="34" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#1f2328">Machine learning</text>
+    <text x="58" y="34" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#1f2328">Machine learning</text>
   </g>
 </svg>

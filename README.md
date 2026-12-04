@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-r2.svg">
-  <img src="assets/hero-light-r2.svg" alt="Ebin Roby — machine learning, AI automation, vibe coder" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-r3.svg">
+  <img src="assets/hero-light-r3.svg" alt="Ebin Roby — machine learning, AI automation, vibe coder" width="100%">
 </picture>
 
 <p align="center">
@@ -13,13 +13,13 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark-r2.svg">
-  <img src="assets/marquee-light-r2.svg" alt="Python, scikit-learn, FastAPI, Django, React, Node.js, OpenAI, Anthropic, Gemini, Power BI, prompt engineering, workflow automation" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark-r3.svg">
+  <img src="assets/marquee-light-r3.svg" alt="Python, scikit-learn, FastAPI, Django, React, Node.js, OpenAI, Anthropic, Gemini, Power BI, prompt engineering, workflow automation" width="100%">
 </picture>
 
 <h3 id="about"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-about-dark-r2.svg">
-  <img src="assets/head-about-light-r2.svg" alt="About" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-about-dark-r3.svg">
+  <img src="assets/head-about-light-r3.svg" alt="About" width="100%">
 </picture></h3>
 
 **Vibe coder, AI automation builder, machine learning engineer.** Diploma in
@@ -33,18 +33,18 @@ in six government schools, and served as a Cyber Security Ambassador under the
 Superintendent of Police, Thrissur.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark-r2.svg">
-  <img src="assets/metrics-light-r2.svg" alt="82.0 percent attrition model accuracy, 99.25 percent mushroom model accuracy, zero runtime dependencies in Orbit, 10 public projects" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark-r3.svg">
+  <img src="assets/metrics-light-r3.svg" alt="82.0 percent attrition model accuracy, 99.25 percent mushroom model accuracy, zero runtime dependencies in Orbit, 10 public projects" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r2.svg">
-  <img src="assets/divider-light-r2.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r3.svg">
+  <img src="assets/divider-light-r3.svg" alt="" width="100%">
 </picture>
 
 <h3 id="vibe-coding"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-vibe-dark-r2.svg">
-  <img src="assets/head-vibe-light-r2.svg" alt="Vibe coder, and an engineer about it" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-vibe-dark-r3.svg">
+  <img src="assets/head-vibe-light-r3.svg" alt="Vibe coder, and an engineer about it" width="100%">
 </picture></h3>
 
 **I vibe-code — deliberately, and fast.** AI writes the first version; I read
@@ -58,8 +58,8 @@ the streaming parser and the credential handling are hand-written and tested
 precisely because that is where generated code quietly gets things wrong.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark-r2.svg">
-  <img src="assets/pipeline-light-r2.svg" alt="How I build: dataset, trained model, REST API, interface" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark-r3.svg">
+  <img src="assets/pipeline-light-r3.svg" alt="How I build: dataset, trained model, REST API, interface" width="100%">
 </picture>
 
 **Building AI into products.** Multi-provider LLM integration (OpenAI, Anthropic,
@@ -75,18 +75,18 @@ workflows, and prompt plumbing designed so a model's output is validated before
 anything downstream trusts it.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r2.svg">
-  <img src="assets/divider-light-r2.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r3.svg">
+  <img src="assets/divider-light-r3.svg" alt="" width="100%">
 </picture>
 
 <h3 id="projects"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-projects-dark-r2.svg">
-  <img src="assets/head-projects-light-r2.svg" alt="Projects" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-projects-dark-r3.svg">
+  <img src="assets/head-projects-light-r3.svg" alt="Projects" width="100%">
 </picture></h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-ml-dark-r2.svg">
-  <img src="assets/cat-ml-light-r2.svg" alt="Machine learning" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-ml-dark-r3.svg">
+  <img src="assets/cat-ml-light-r3.svg" alt="Machine learning" width="100%">
 </picture>
 
 **[Employee Attrition Prediction](https://github.com/ebinrobycode/employee-attrition-prediction)**
@@ -102,8 +102,8 @@ Face detection on uploaded photos using OpenCV's YuNet ONNX detector, with confi
 `OpenCV` `Streamlit` `ONNX`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-stack-dark-r2.svg">
-  <img src="assets/cat-stack-light-r2.svg" alt="Full-stack and AI" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-stack-dark-r3.svg">
+  <img src="assets/cat-stack-light-r3.svg" alt="Full-stack and AI" width="100%">
 </picture>
 
 **[Orbit — local AI workspace](https://github.com/ebinrobycode/orbit-ai-workspace)**
@@ -119,8 +119,8 @@ Multi-role academic dashboard: Student, Teacher, Tutor and HOD each get their ow
 `React` `Express` `Recharts`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-data-dark-r2.svg">
-  <img src="assets/cat-data-light-r2.svg" alt="Front-end and data" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-data-dark-r3.svg">
+  <img src="assets/cat-data-light-r3.svg" alt="Front-end and data" width="100%">
 </picture>
 
 **[ElectroVista Power BI pack](https://github.com/ebinrobycode/electrovista-powerbi-analytics)**
@@ -140,13 +140,13 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
 `Vanilla JS` `Canvas`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r2.svg">
-  <img src="assets/divider-light-r2.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r3.svg">
+  <img src="assets/divider-light-r3.svg" alt="" width="100%">
 </picture>
 
 <h3 id="skills"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-skills-dark-r2.svg">
-  <img src="assets/head-skills-light-r2.svg" alt="Skills" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-skills-dark-r3.svg">
+  <img src="assets/head-skills-light-r3.svg" alt="Skills" width="100%">
 </picture></h3>
 
 **Languages** — Python · JavaScript (ES6+) · Java · C · C++ · PHP · SQL · DAX · HTML/CSS
@@ -166,13 +166,13 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
 **Tools** — Git · GitHub · VS Code · Streamlit · SQLite · MS Office · Google Workspace
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r2.svg">
-  <img src="assets/divider-light-r2.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r3.svg">
+  <img src="assets/divider-light-r3.svg" alt="" width="100%">
 </picture>
 
 <h3 id="beyond-code"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-beyond-dark-r2.svg">
-  <img src="assets/head-beyond-light-r2.svg" alt="Beyond code" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-beyond-dark-r3.svg">
+  <img src="assets/head-beyond-light-r3.svg" alt="Beyond code" width="100%">
 </picture></h3>
 
 **Leadership &amp; outreach**
@@ -195,13 +195,13 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
 **Languages** — English · Malayalam · Hindi
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r2.svg">
-  <img src="assets/divider-light-r2.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r3.svg">
+  <img src="assets/divider-light-r3.svg" alt="" width="100%">
 </picture>
 
 <h3 id="activity"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-activity-dark-r2.svg">
-  <img src="assets/head-activity-light-r2.svg" alt="Activity" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-activity-dark-r3.svg">
+  <img src="assets/head-activity-light-r3.svg" alt="Activity" width="100%">
 </picture></h3>
 
 <p align="center">
@@ -234,13 +234,13 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
 <sub>The cards above are rendered live by [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) and [streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats); the contribution snake is regenerated every six hours by a GitHub Action in this repository.</sub>
 
 <h3 id="contact"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-contact-dark-r2.svg">
-  <img src="assets/head-contact-light-r2.svg" alt="Contact" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-contact-dark-r3.svg">
+  <img src="assets/head-contact-light-r3.svg" alt="Contact" width="100%">
 </picture></h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark-r2.svg">
-  <img src="assets/footer-light-r2.svg" alt="Open to opportunities in machine learning, backend, full-stack and AI automation — Kodakara, Thrissur, Kerala" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark-r3.svg">
+  <img src="assets/footer-light-r3.svg" alt="Open to opportunities in machine learning, backend, full-stack and AI automation — Kodakara, Thrissur, Kerala" width="100%">
 </picture>
 
 <p align="center">
