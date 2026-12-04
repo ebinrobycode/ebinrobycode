@@ -13,8 +13,8 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark-r3.svg">
-  <img src="assets/marquee-light-r3.svg" alt="Python, scikit-learn, FastAPI, Django, React, Node.js, OpenAI, Anthropic, Gemini, Power BI, prompt engineering, workflow automation" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark-r4.svg">
+  <img src="assets/marquee-light-r4.svg" alt="Python, scikit-learn, FastAPI, Django, React, Node.js, OpenAI, Anthropic, Gemini, Power BI, prompt engineering, workflow automation" width="100%">
 </picture>
 
 <h3 id="about"><picture>
