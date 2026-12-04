@@ -211,8 +211,8 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ebinrobycode&hide_border=true&background=00000000&ring=58a6ff&fire=3fb950&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e&stroke=30363d">
-    <img src="https://streak-stats.demolab.com?user=ebinrobycode&hide_border=true&background=00000000&ring=0969da&fire=1a7f37&currStreakLabel=656d76&sideLabels=656d76&dates=656d76&stroke=d0d7de" alt="Contribution streak for ebinrobycode" height="165">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ebinrobycode&hide_border=true&background=00000000&ring=58a6ff&fire=3fb950&currStreakLabel=8b949e&sideNums=e6edf3&currStreakNum=e6edf3&sideLabels=8b949e&dates=8b949e&stroke=30363d">
+    <img src="https://streak-stats.demolab.com?user=ebinrobycode&hide_border=true&background=00000000&ring=0969da&fire=1a7f37&currStreakLabel=656d76&sideNums=1f2328&currStreakNum=1f2328&sideLabels=656d76&dates=656d76&stroke=d0d7de" alt="Contribution streak for ebinrobycode" height="165">
   </picture>
 </p>
 
