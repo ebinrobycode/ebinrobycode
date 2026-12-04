@@ -32,14 +32,24 @@
     </mask>
 
     <style>
-      .chip      { opacity: 0; animation: pop 11s ease-out infinite; }
-      .chip.c1   { animation-delay: 5.4s; }
-      .chip.c2   { animation-delay: 5.8s; }
-      .chip.c3   { animation-delay: 6.2s; }
-      @keyframes pop {
-        0%, 4%   { opacity: 0; transform: translateY(6px); }
-        9%, 82%  { opacity: 1; transform: translateY(0); }
-        90%, 100%{ opacity: 0; transform: translateY(0); }
+      .chip    { opacity: 0; }
+      .chip.c1 { animation: pop1 11s ease-out infinite; }
+      .chip.c2 { animation: pop2 11s ease-out infinite; }
+      .chip.c3 { animation: pop3 11s ease-out infinite; }
+      @keyframes pop1 {
+        0%, 47%   { opacity: 0; transform: translateY(6px); }
+        53%, 90%  { opacity: 1; transform: translateY(0); }
+        96%, 100% { opacity: 0; transform: translateY(0); }
+      }
+      @keyframes pop2 {
+        0%, 50%   { opacity: 0; transform: translateY(6px); }
+        56%, 90%  { opacity: 1; transform: translateY(0); }
+        96%, 100% { opacity: 0; transform: translateY(0); }
+      }
+      @keyframes pop3 {
+        0%, 53%   { opacity: 0; transform: translateY(6px); }
+        59%, 90%  { opacity: 1; transform: translateY(0); }
+        96%, 100% { opacity: 0; transform: translateY(0); }
       }
       .caret { animation: blink 1s steps(1) infinite; }
       @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
