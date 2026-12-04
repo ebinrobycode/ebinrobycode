@@ -4,8 +4,8 @@
 </picture>
 
 <p align="center">
+  <a href="#vibe-coding"><b>Vibe coding &amp; AI automation</b></a> ·
   <a href="#projects">Projects</a> ·
-  <a href="#vibe-coding">Vibe coding and AI automation</a> ·
   <a href="#skills">Skills</a> ·
   <a href="#beyond-code">Beyond code</a> ·
   <a href="#contact">Contact</a>
@@ -16,19 +16,32 @@
   <img src="assets/marquee-light.svg" alt="Python, scikit-learn, FastAPI, Django, React, Node.js, OpenAI, Anthropic, Gemini, Power BI, prompt engineering, workflow automation" width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" alt="" width="100%">
+</picture>
+
 ### About
 
 **Vibe coder, AI automation builder, machine learning engineer.** Diploma in
 Computer Software Engineering, focused on machine learning, backend development
-and cybersecurity. I like problems where the work isn't finished
-until someone can actually use the result — so most of my projects run the whole
-way from a dataset to a deployed API to a working interface.
+and cybersecurity. I like problems where the work isn't finished until someone
+can actually use the result — so my projects run the whole way from a dataset to
+a deployed API to a working interface.
 
 Outside the editor I've led a six-person AI/ML team, run Generative AI workshops
 in six government schools, and served as a Cyber Security Ambassador under the
 Superintendent of Police, Thrissur.
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark-v2.svg">
+  <img src="assets/pipeline-light-v2.svg" alt="How I build: dataset, trained model, REST API, interface" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" alt="" width="100%">
+</picture>
 
 <h3 id="vibe-coding">⚡ Vibe coder, and an engineer about it</h3>
 
@@ -38,10 +51,9 @@ ground: trained models, a Django platform, a React dashboard and a
 zero-dependency Node server, all shipped and documented.
 
 The skill is not prompting. It is knowing which parts of generated code need
-rewriting by hand: in
-[Orbit](https://github.com/ebinrobycode/orbit-ai-workspace) the streaming parser
-and the credential handling are hand-written and tested precisely because that's
-where generated code quietly gets things wrong.
+rewriting by hand — in [Orbit](https://github.com/ebinrobycode/orbit-ai-workspace)
+the streaming parser and the credential handling are hand-written and tested
+precisely because that is where generated code quietly gets things wrong.
 
 **Building AI into products.** Multi-provider LLM integration (OpenAI, Anthropic,
 Gemini, OpenRouter) behind a single interface, streaming responses over SSE with
@@ -55,7 +67,10 @@ rebuilds its PDF and every chart from one command), scripted data and build
 workflows, and prompt plumbing designed so a model's output is validated before
 anything downstream trusts it.
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" alt="" width="100%">
+</picture>
 
 <h3 id="projects">Projects</h3>
 
@@ -73,7 +88,7 @@ Edible vs. poisonous prediction from physical characteristics. Bernoulli Naive B
 Face detection on uploaded photos using OpenCV's YuNet ONNX detector, with confidence-labelled boxes and tuneable thresholds. Detection logic kept out of the UI layer and unit-tested.
 `OpenCV` `Streamlit` `ONNX`
 
-#### 🧩 Full-stack & AI
+#### 🧩 Full-stack &amp; AI
 
 **[Orbit — local AI workspace](https://github.com/ebinrobycode/orbit-ai-workspace)**
 A **zero-dependency** Node.js server unifying chat, image and video generation across five AI providers. Hand-written streaming SSE parser that survives chunk-split frames, CRLF and UTF-8 characters split mid-byte; three provider wire formats normalised behind one interface; CSP, Host/Origin checks, session-token CSRF protection, atomic `0600` credential storage and real upstream cancellation.
@@ -87,7 +102,7 @@ Service-centre booking platform — two account types on a custom Django user mo
 Multi-role academic dashboard: Student, Teacher, Tutor and HOD each get their own view of marks, attendance, at-risk flags and department pass rates. Recharts visualisations, CSV import, Express API.
 `React` `Express` `Recharts`
 
-#### 📊 Front-end & data
+#### 📊 Front-end &amp; data
 
 **[ElectroVista Power BI pack](https://github.com/ebinrobycode/electrovista-powerbi-analytics)**
 A complete retail analytics build pack — cleaned datasets, a 17-measure DAX library covering inventory valuation, margin and growth, a report theme, and a visual-by-visual build guide.
@@ -105,31 +120,37 @@ Indian legal-help assistant: a keyword-routed guidance engine that answers in nu
 The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written game loop with delta timing, sprites rasterised from ASCII maps, particle effects and a local leaderboard. No frameworks, no image assets.
 `Vanilla JS` `Canvas`
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" alt="" width="100%">
+</picture>
 
 <h3 id="skills">Skills</h3>
 
 **Languages** — Python · JavaScript (ES6+) · Java · C · C++ · PHP · SQL · DAX · HTML/CSS
 
-**ML & data** — scikit-learn · pandas · NumPy · Matplotlib · Seaborn · OpenCV · cross-validation, ROC-AUC and confusion-matrix evaluation · feature engineering · leakage-safe pipelines
+**ML &amp; data** — scikit-learn · pandas · NumPy · Matplotlib · Seaborn · OpenCV · cross-validation, ROC-AUC and confusion-matrix evaluation · feature engineering · leakage-safe pipelines
 
-**AI & automation** — vibe coding (AI-assisted development, reviewed and tested) · OpenAI, Anthropic and Gemini APIs · multi-provider adapters · streaming (SSE) responses and cancellation · prompt engineering · AI-assisted development workflows · scripted report and build pipelines
+**AI &amp; automation** — vibe coding (AI-assisted development, reviewed and tested) · OpenAI, Anthropic and Gemini APIs · multi-provider adapters · streaming (SSE) responses and cancellation · prompt engineering · scripted report and build pipelines
 
 **Backend** — FastAPI · Django · Express · Node.js standard library · REST and OpenAPI design · authentication and role-based access
 
 **Frontend** — React 19 · React Router · Vite · Tailwind CSS · Framer Motion · Recharts · HTML5 Canvas · animated SVG
 
-**Data & BI** — Power BI · DAX measure design · data modelling · report design
+**Data &amp; BI** — Power BI · DAX measure design · data modelling · report design
 
 **Security** — Google Cybersecurity Certificate · ethical hacking fundamentals · secure-by-default web server design (CSP, CSRF, DNS-rebinding protection)
 
 **Tools** — Git · GitHub · VS Code · Streamlit · SQLite · MS Office · Google Workspace
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" alt="" width="100%">
+</picture>
 
 <h3 id="beyond-code">Beyond code</h3>
 
-**Leadership & outreach**
+**Leadership &amp; outreach**
 - Cyber Security Ambassador under the Superintendent of Police, Thrissur
 - Conducted Generative AI workshops at six government schools in the Thrissur region
 - Career Ambassador for KKMMPTC; led the six-person team that built the college website
@@ -148,19 +169,23 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
 
 **Languages** — English · Malayalam · Hindi
 
----
-
 <h3 id="contact">Contact</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" alt="Open to opportunities in machine learning, backend, full-stack and AI automation — Kodakara, Thrissur, Kerala" width="100%">
+</picture>
 
 <p align="center">
   <a href="mailto:ebin.official@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://www.linkedin.com/in/ebin-roby/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://github.com/ebinrobycode">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
 
-<p align="center"><sub>Kodakara, Thrissur, Kerala · open to opportunities in ML, backend, full-stack and AI automation</sub></p>
-
-<p align="center"><sub>Vibe coder — AI writes the draft, I ship the product</sub></p>
+<p align="center"><sub>Vibe coder — AI writes the draft, I ship the product.</sub></p>
