@@ -4,7 +4,7 @@
 //
 // Self-hosted on purpose: the public github-readme-stats instance returns 503
 // under load, and a broken image on a profile README is worse than no image.
-import { writeFileSync } from "node:fs";
+import { writeFileSync, readFileSync } from "node:fs";
 
 const user = process.argv[2] || "ebinrobycode";
 const ver = process.argv[3] || "r3";
@@ -50,11 +50,23 @@ const projects = Object.values(byProject).reduce((a, b) => a + b, 0) || 1;
 const top = Object.entries(byProject).sort((a, b) => b[1] - a[1]).slice(0, 6)
   .map(([name, n]) => ({ name, n, pct: (n / projects) * 100 }));
 
+// Salt and pepper. #767676 and #4a4a4a are derived steps: the four palette
+// values alone leave no readable secondary text on white, and no hairline on
+// #2b2b2b that is not harsh.
 const PALETTE = {
-  light: { BG2: "#f6f8fa", FG: "#1f2328", MUTED: "#656d76", A1: "#0969da", A2: "#1a7f37", GRID: "#d0d7de" },
-  dark:  { BG2: "#161b22", FG: "#e6edf3", MUTED: "#8b949e", A1: "#58a6ff", A2: "#3fb950", GRID: "#30363d" },
+  light: { BG2: "#ffffff", FG: "#2b2b2b", MUTED: "#767676", A1: "#2b2b2b", A2: "#767676", GRID: "#d4d4d4" },
+  dark:  { BG2: "#2b2b2b", FG: "#ffffff", MUTED: "#b3b3b3", A1: "#ffffff", A2: "#b3b3b3", GRID: "#4a4a4a" },
 };
-const FONT = "'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+const FONT = "'Lato', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+
+// GitHub blocks external resources inside an SVG loaded as an image, so Lato
+// rides along as a data URI, subsetted to the glyphs this card can print.
+const b64 = (w) => readFileSync(new URL("./font/lato-" + w + ".b64", import.meta.url), "utf8").trim();
+const FONTFACE =
+  "<style>" +
+  "@font-face{font-family:'Lato';font-style:normal;font-weight:400;src:url(data:font/woff2;base64," + b64(400) + ") format('woff2');}" +
+  "@font-face{font-family:'Lato';font-style:normal;font-weight:700;src:url(data:font/woff2;base64," + b64(700) + ") format('woff2');}" +
+  "</style>";
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 const mb = total / 1048576;
@@ -90,6 +102,7 @@ const card = (t) => {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 ${h}" width="100%" height="${h}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${own.length} public repositories, ${mb.toFixed(1)} MB of code published, ${Object.keys(bytes).length} languages in use">
   <title>GitHub at a glance</title>
   <defs>
+    ${FONTFACE}
     <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="${c.A1}"/><stop offset="1" stop-color="${c.A2}"/>
     </linearGradient>

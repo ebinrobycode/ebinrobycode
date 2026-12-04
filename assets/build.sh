@@ -8,17 +8,20 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 PAD=40
-VER=r5   # bump on every rebuild: camo caches images by URL
+VER=r6   # bump on every rebuild: camo caches images by URL
 
 emit () {  # emit <outfile-stem> <template-file>
   local stem="$1" tpl="$2"
   for theme in light dark; do
     if [ "$theme" = light ]; then
-      BG="#ffffff"; BG2="#f6f8fa"; FG="#1f2328"; MUTED="#656d76"
-      A1="#0969da"; A2="#1a7f37"; GRID="#d0d7de"
+      # Salt and pepper. #767676 and #4a4a4a are derived steps: the four
+      # palette values alone leave no readable secondary text on white and
+      # no hairline on #2b2b2b that is not harsh.
+      BG="#ffffff"; BG2="#ffffff"; FG="#2b2b2b"; MUTED="#767676"
+      A1="#2b2b2b"; A2="#767676"; GRID="#d4d4d4"
     else
-      BG="#0d1117"; BG2="#161b22"; FG="#e6edf3"; MUTED="#8b949e"
-      A1="#58a6ff"; A2="#3fb950"; GRID="#30363d"
+      BG="#2b2b2b"; BG2="#2b2b2b"; FG="#ffffff"; MUTED="#b3b3b3"
+      A1="#ffffff"; A2="#b3b3b3"; GRID="#4a4a4a"
     fi
     sed -e "s|__BG__|$BG|g" -e "s|__BG2__|$BG2|g" -e "s|__FG__|$FG|g" \
         -e "s|__MUTED__|$MUTED|g" -e "s|__A1__|$A1|g" -e "s|__A2__|$A2|g" \
@@ -26,7 +29,7 @@ emit () {  # emit <outfile-stem> <template-file>
   done
 }
 
-FONT="'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+FONT="'Lato', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
 FONTQ="\"$FONT\""
 MONO="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace"
 
@@ -36,6 +39,11 @@ MONO="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace"
 FONTHEAD="'Playfair Display', Georgia, 'Times New Roman', serif"
 FACE=$(cat font/playfair-subset.b64)
 FONTFACE="<style>@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,$FACE) format('woff2');}</style>"
+
+LATO4=$(cat font/lato-400.b64)
+LATO7=$(cat font/lato-700.b64)
+LATOFACE7="<style>@font-face{font-family:'Lato';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,$LATO7) format('woff2');}</style>"
+LATOFACE="<style>@font-face{font-family:'Lato';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,$LATO4) format('woff2');}@font-face{font-family:'Lato';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,$LATO7) format('woff2');}</style>"
 TPL=$(mktemp -d)
 trap 'rm -rf "$TPL"' EXIT
 
@@ -44,6 +52,7 @@ cat > "$TPL/hero.svg" <<EOF
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="900" height="236" role="img" aria-label="Ebin Roby — machine learning, AI automation, vibe coder">
   <title>Ebin Roby — machine learning, AI automation, vibe coder</title>
   <defs>
+    $LATOFACE
     $FONTFACE
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="__BG__"/><stop offset="1" stop-color="__BG2__"/>
@@ -187,6 +196,7 @@ mkcat () {
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 46" width="100%" height="46" preserveAspectRatio="xMidYMid meet" role="img" aria-label="$title">
   <title>$title</title>
   <defs>
+    $LATOFACE7
     <linearGradient id="cl" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="__A1__" stop-opacity="0.85"/>
       <stop offset="1" stop-color="__A1__" stop-opacity="0"/>
@@ -252,6 +262,7 @@ cat > "$TPL/pipeline.svg" <<EOF
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 196" width="900" height="196" role="img" aria-label="How I build: dataset, trained model, REST API, interface">
   <title>Every project runs the whole way: dataset to model to API to interface</title>
   <defs>
+    $LATOFACE
     <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="__A1__"/><stop offset="1" stop-color="__A2__"/>
     </linearGradient>
@@ -351,6 +362,7 @@ cat > "$TPL/metrics.svg" <<EOF
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 196" width="100%" height="196" preserveAspectRatio="xMidYMid meet" role="img" aria-label="82.0 percent attrition model accuracy, 99.25 percent mushroom model accuracy, zero runtime dependencies in Orbit, 10 public projects">
   <title>By the numbers</title>
   <defs>
+    $LATOFACE
     <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="__A1__"/><stop offset="1" stop-color="__A2__"/>
     </linearGradient>
@@ -395,6 +407,7 @@ cat > "$TPL/footer.svg" <<EOF
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 96" width="100%" height="96" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Open to opportunities: machine learning, backend, full-stack and AI automation. Kodakara, Thrissur, Kerala.">
   <title>Open to opportunities</title>
   <defs>
+    $LATOFACE
     <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="__BG2__"/><stop offset="1" stop-color="__BG__"/>
     </linearGradient>
@@ -446,10 +459,10 @@ mkicon () {  # mkicon <stem> <label> <brand-colour> <icon-markup>
 EOF
   emit "$stem" "$TPL/i.svg"
 }
-mkicon icon-email "Email" "#d14836" \
-  '<g fill="none" stroke="#d14836" stroke-width="3.4" stroke-linejoin="round"><rect x="1" y="6" width="46" height="36" rx="4"/><path d="M3 10 24 26 45 10"/></g>'
-mkicon icon-linkedin "LinkedIn" "#0a66c2" \
-  '<g fill="#0a66c2"><rect x="1" y="1" width="46" height="46" rx="7"/></g><g fill="#ffffff"><circle cx="13" cy="14" r="4"/><rect x="9.5" y="20" width="7" height="19"/><path d="M22 20h6.7v2.7h.1c.9-1.6 3.2-3.3 6.6-3.3 7 0 8.3 4.4 8.3 10.2V39h-7v-8.3c0-2 0-4.6-2.9-4.6s-3.4 2.2-3.4 4.4V39h-7z"/></g>'
+mkicon icon-email "Email" "__FG__" \
+  '<g fill="none" stroke="__FG__" stroke-width="3.4" stroke-linejoin="round"><rect x="1" y="6" width="46" height="36" rx="4"/><path d="M3 10 24 26 45 10"/></g>'
+mkicon icon-linkedin "LinkedIn" "__FG__" \
+  '<g fill="__FG__"><rect x="1" y="1" width="46" height="46" rx="7"/></g><g fill="__BG__"><circle cx="13" cy="14" r="4"/><rect x="9.5" y="20" width="7" height="19"/><path d="M22 20h6.7v2.7h.1c.9-1.6 3.2-3.3 6.6-3.3 7 0 8.3 4.4 8.3 10.2V39h-7v-8.3c0-2 0-4.6-2.9-4.6s-3.4 2.2-3.4 4.4V39h-7z"/></g>'
 mkicon icon-github "GitHub" "__FG__" \
   '<path fill="__FG__" d="M24 1C11.3 1 1 11.3 1 24c0 10.2 6.6 18.8 15.7 21.8 1.2.2 1.6-.5 1.6-1.1v-4c-6.4 1.4-7.7-3.1-7.7-3.1-1-2.7-2.5-3.4-2.5-3.4-2.1-1.4.2-1.4.2-1.4 2.3.2 3.5 2.4 3.5 2.4 2.1 3.5 5.4 2.5 6.7 1.9.2-1.5.8-2.5 1.5-3.1-5.1-.6-10.5-2.6-10.5-11.4 0-2.5.9-4.6 2.4-6.2-.2-.6-1-3 .2-6.2 0 0 1.9-.6 6.3 2.4 1.8-.5 3.8-.8 5.7-.8s3.9.3 5.7.8c4.4-3 6.3-2.4 6.3-2.4 1.2 3.2.5 5.6.2 6.2 1.5 1.6 2.4 3.7 2.4 6.2 0 8.8-5.4 10.8-10.5 11.4.8.7 1.6 2.1 1.6 4.3v6.4c0 .6.4 1.3 1.6 1.1C40.4 42.8 47 34.2 47 24 47 11.3 36.7 1 24 1z"/>'
 
@@ -459,13 +472,14 @@ mknav () {  # mknav <stem> <label> <width> <textLength> <primary 0|1> <delay>
   local stem="$1" label="$2" w="$3" tl="$4" primary="$5" delay="$6"
   local fill stroke tcolor
   if [ "$primary" = 1 ]; then
-    fill="__A1__"; stroke="__A1__"; tcolor="#ffffff"
+    fill="__A1__"; stroke="__A1__"; tcolor="__BG__"
   else
     fill="__BG2__"; stroke="__GRID__"; tcolor="__FG__"
   fi
   cat > "$TPL/n.svg" <<EOF
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 $w 40" width="$w" height="40" role="img" aria-label="$label">
   <title>$label</title>
+  <defs>$LATOFACE7</defs>
   <rect x="1" y="1" width="$((w - 2))" height="38" rx="10" fill="$fill" stroke="$stroke" stroke-width="1.5"/>
   <rect x="1" y="1" width="$((w - 2))" height="38" rx="10" fill="none" stroke="__A2__" stroke-width="1.5"
         stroke-dasharray="$((w * 2 + 76))" stroke-dashoffset="$((w * 2 + 76))" opacity="0.85">
