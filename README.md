@@ -204,20 +204,10 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
   <img src="assets/head-activity-light-r3.svg" alt="Activity" width="100%">
 </picture></h3>
 
-<p align="center">
-  <a href="https://github.com/ebinrobycode?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ebinrobycode&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=github_dark&bg_color=00000000&title_color=58a6ff&icon_color=3fb950&text_color=8b949e">
-      <img src="https://github-readme-stats.vercel.app/api?username=ebinrobycode&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=00000000&title_color=0969da&icon_color=1a7f37&text_color=656d76" alt="GitHub statistics for ebinrobycode" height="165">
-    </picture>
-  </a>
-  <a href="https://github.com/ebinrobycode?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ebinrobycode&layout=compact&langs_count=8&hide_border=true&theme=github_dark&bg_color=00000000&title_color=58a6ff&text_color=8b949e">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ebinrobycode&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0969da&text_color=656d76" alt="Most used languages across ebinrobycode's repositories" height="165">
-    </picture>
-  </a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gh-stats-dark-r3.svg">
+  <img src="assets/gh-stats-light-r3.svg" alt="14 public repositories, 3.1 MB of code published, 7 languages in use" width="100%">
+</picture>
 
 <p align="center">
   <picture>
@@ -231,7 +221,7 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
   <img src="https://raw.githubusercontent.com/ebinrobycode/ebinrobycode/output/snake.svg" alt="A snake eating the contribution graph of ebinrobycode" width="100%">
 </picture>
 
-<sub>The cards above are rendered live by [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) and [streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats); the contribution snake is regenerated every six hours by a GitHub Action in this repository.</sub>
+<sub>The card above is rebuilt daily from the GitHub API by <a href="assets/gh-stats.mjs">a script in this repository</a>; the streak comes from <a href="https://github.com/DenverCoder1/github-readme-streak-stats">streak-stats</a>, and the contribution snake is regenerated every six hours by a GitHub Action here.</sub>
 
 <h3 id="contact"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/head-contact-dark-r3.svg">
