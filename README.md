@@ -211,8 +211,8 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ebinrobycode&hide_border=true&background=00000000&ring=58a6ff&fire=3fb950&currStreakLabel=8b949e&sideNums=e6edf3&currStreakNum=e6edf3&sideLabels=8b949e&dates=8b949e&stroke=30363d">
-    <img src="https://streak-stats.demolab.com?user=ebinrobycode&hide_border=true&background=00000000&ring=0969da&fire=1a7f37&currStreakLabel=656d76&sideNums=1f2328&currStreakNum=1f2328&sideLabels=656d76&dates=656d76&stroke=d0d7de" alt="Contribution streak for ebinrobycode" height="165">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ebinrobycode&hide_border=true&background=00000000&ring=ffffff&fire=b3b3b3&currStreakLabel=b3b3b3&sideLabels=b3b3b3&dates=b3b3b3&sideNums=ffffff&currStreakNum=ffffff&stroke=4a4a4a&sideLabels=8b949e&dates=8b949e&stroke=30363d">
+    <img src="https://streak-stats.demolab.com?user=ebinrobycode&hide_border=true&background=00000000&ring=2b2b2b&fire=767676&currStreakLabel=767676&sideLabels=767676&dates=767676&sideNums=2b2b2b&currStreakNum=2b2b2b&stroke=d4d4d4&sideLabels=656d76&dates=656d76&stroke=d0d7de" alt="Contribution streak for ebinrobycode" height="165">
   </picture>
 </p>
 
