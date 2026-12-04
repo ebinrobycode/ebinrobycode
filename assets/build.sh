@@ -8,7 +8,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 PAD=40
-VER=r3   # bump on every rebuild: camo caches images by URL
+VER=r5   # bump on every rebuild: camo caches images by URL
 
 emit () {  # emit <outfile-stem> <template-file>
   local stem="$1" tpl="$2"
@@ -29,6 +29,13 @@ emit () {  # emit <outfile-stem> <template-file>
 FONT="'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
 FONTQ="\"$FONT\""
 MONO="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace"
+
+# Playfair Display for headings. GitHub blocks external resources inside an SVG
+# loaded as an image, so the font is embedded as a data URI, subsetted by Google
+# Fonts to only the glyphs the headings use (4 KB). SIL Open Font License 1.1.
+FONTHEAD="'Playfair Display', Georgia, 'Times New Roman', serif"
+FACE=$(cat font/playfair-subset.b64)
+FONTFACE="<style>@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,$FACE) format('woff2');}</style>"
 TPL=$(mktemp -d)
 trap 'rm -rf "$TPL"' EXIT
 
@@ -37,6 +44,7 @@ cat > "$TPL/hero.svg" <<EOF
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="900" height="236" role="img" aria-label="Ebin Roby — machine learning, AI automation, vibe coder">
   <title>Ebin Roby — machine learning, AI automation, vibe coder</title>
   <defs>
+    $FONTFACE
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="__BG__"/><stop offset="1" stop-color="__BG2__"/>
     </linearGradient>
@@ -87,7 +95,7 @@ cat > "$TPL/hero.svg" <<EOF
   <circle cx="772" cy="118" r="13" fill="url(#accent)"/>
 
   <g mask="url(#nameWipe)">
-    <text x="__PAD__" y="94" font-family="$FONT" font-size="54" font-weight="700" fill="__FG__" textLength="252" lengthAdjust="spacing">Ebin Roby</text>
+    <text x="__PAD__" y="94" font-family="$FONTHEAD" font-size="54" font-weight="700" fill="__FG__" textLength="255" lengthAdjust="spacing">Ebin Roby</text>
   </g>
   <rect x="__PAD__" y="104" width="0" height="4" rx="2" fill="url(#accent)">
     <animate attributeName="width" values="0;252;252;0" keyTimes="0;0.16;0.95;1" dur="14s"
@@ -147,12 +155,13 @@ mkhead () {
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 58" width="900" height="58" role="img" aria-label="$title">
   <title>$title</title>
   <defs>
+    $FONTFACE
     <linearGradient id="hl" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="__A1__"/><stop offset="1" stop-color="__A2__"/>
     </linearGradient>
   </defs>
   <rect x="2" y="18" width="4" height="22" rx="2" fill="url(#hl)"/>
-  <text x="22" y="38" font-family="$FONT" font-size="26" font-weight="700" fill="__FG__"
+  <text x="22" y="38" font-family="$FONTHEAD" font-size="26" font-weight="700" fill="__FG__"
         textLength="$tl" lengthAdjust="spacing">$title</text>
   <rect x="22" y="47" width="0" height="3" rx="1.5" fill="url(#hl)">
     <animate attributeName="width" values="0;$tl;$tl;0" keyTimes="0;0.14;0.93;1" dur="13s"
@@ -162,13 +171,13 @@ mkhead () {
 EOF
   emit "$stem" "$TPL/h.svg"
 }
-mkhead head-about    "About"                                 78
-mkhead head-vibe     "Vibe coder, and an engineer about it"  468
-mkhead head-projects "Projects"                             116
-mkhead head-skills   "Skills"                                76
-mkhead head-beyond   "Beyond code"                          158
-mkhead head-activity "Activity"                             122
-mkhead head-contact  "Contact"                              104
+mkhead head-about    "About"                                 72
+mkhead head-vibe     "Vibe coder, and an engineer about it"  429
+mkhead head-projects "Projects"                              96
+mkhead head-skills   "Skills"                                65
+mkhead head-beyond   "Beyond code"                          152
+mkhead head-activity "Activity"                              91
+mkhead head-contact  "Contact"                               94
 
 # ─────────────────────────────── category banners ───────────────────────────────
 # mkcat <stem> <title> <textLength> <icon-path-d>
