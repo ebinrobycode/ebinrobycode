@@ -206,7 +206,7 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/gh-stats-dark-r3.svg">
-  <img src="assets/gh-stats-light-r3.svg" alt="14 public repositories, 3.1 MB of code published, 7 languages in use" width="100%">
+  <img src="assets/gh-stats-light-r3.svg" alt="GitHub at a glance: public repositories, code published, languages in use, last push, and projects by language" width="100%">
 </picture>
 
 <p align="center">

@@ -20,15 +20,22 @@ jobs:
         with:
           node-version: 22
 
-      - name: Build the card
+      # The filename carries the build date because GitHub's camo proxy caches
+      # images by URL: a card rebuilt under the same name would never be shown.
+      - name: Build the card and point the README at it
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node assets/gh-stats.mjs "${{ github.repository_owner }}" r3
+        run: |
+          set -euo pipefail
+          STAMP=$(date -u +%Y%m%d)
+          node assets/gh-stats.mjs "${{ github.repository_owner }}" "$STAMP"
+          ls assets/gh-stats-*.svg | grep -v -- "-$STAMP.svg" | xargs -r rm --
+          sed -i -E "s|assets/gh-stats-(light\|dark)-[0-9a-zA-Z]+\.svg|assets/gh-stats-\1-$STAMP.svg|g" README.md
 
       - name: Commit it if it changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/gh-stats-*.svg
+          git add -A assets README.md
           git diff --cached --quiet || git commit -m "Rebuild the GitHub stats card"
           git push
