@@ -16,12 +16,10 @@
   <img src="assets/marquee-light.svg" alt="Python, scikit-learn, FastAPI, Django, React, Node.js, OpenAI, Anthropic, Gemini, Power BI, prompt engineering, workflow automation" width="100%">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <img src="assets/divider-light.svg" alt="" width="100%">
-</picture>
-
-### About
+<h3 id="about"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-about-dark.svg">
+  <img src="assets/head-about-light.svg" alt="About" width="100%">
+</picture></h3>
 
 **Vibe coder, AI automation builder, machine learning engineer.** Diploma in
 Computer Software Engineering, focused on machine learning, backend development
@@ -34,8 +32,8 @@ in six government schools, and served as a Cyber Security Ambassador under the
 Superintendent of Police, Thrissur.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark-v2.svg">
-  <img src="assets/pipeline-light-v2.svg" alt="How I build: dataset, trained model, REST API, interface" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
+  <img src="assets/metrics-light.svg" alt="82.0 percent attrition model accuracy, 99.25 percent mushroom model accuracy, zero runtime dependencies in Orbit, 10 public projects" width="100%">
 </picture>
 
 <picture>
@@ -43,7 +41,10 @@ Superintendent of Police, Thrissur.
   <img src="assets/divider-light.svg" alt="" width="100%">
 </picture>
 
-<h3 id="vibe-coding">⚡ Vibe coder, and an engineer about it</h3>
+<h3 id="vibe-coding"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-vibe-dark.svg">
+  <img src="assets/head-vibe-light.svg" alt="Vibe coder, and an engineer about it" width="100%">
+</picture></h3>
 
 **I vibe-code — deliberately, and fast.** AI writes the first version; I read
 every line, test it, and harden what survives. It is how I cover this much
@@ -54,6 +55,11 @@ The skill is not prompting. It is knowing which parts of generated code need
 rewriting by hand — in [Orbit](https://github.com/ebinrobycode/orbit-ai-workspace)
 the streaming parser and the credential handling are hand-written and tested
 precisely because that is where generated code quietly gets things wrong.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark-v2.svg">
+  <img src="assets/pipeline-light-v2.svg" alt="How I build: dataset, trained model, REST API, interface" width="100%">
+</picture>
 
 **Building AI into products.** Multi-provider LLM integration (OpenAI, Anthropic,
 Gemini, OpenRouter) behind a single interface, streaming responses over SSE with
@@ -72,7 +78,10 @@ anything downstream trusts it.
   <img src="assets/divider-light.svg" alt="" width="100%">
 </picture>
 
-<h3 id="projects">Projects</h3>
+<h3 id="projects"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-projects-dark.svg">
+  <img src="assets/head-projects-light.svg" alt="Projects" width="100%">
+</picture></h3>
 
 #### 🤖 Machine learning
 
@@ -125,7 +134,10 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
   <img src="assets/divider-light.svg" alt="" width="100%">
 </picture>
 
-<h3 id="skills">Skills</h3>
+<h3 id="skills"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-skills-dark.svg">
+  <img src="assets/head-skills-light.svg" alt="Skills" width="100%">
+</picture></h3>
 
 **Languages** — Python · JavaScript (ES6+) · Java · C · C++ · PHP · SQL · DAX · HTML/CSS
 
@@ -148,7 +160,10 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
   <img src="assets/divider-light.svg" alt="" width="100%">
 </picture>
 
-<h3 id="beyond-code">Beyond code</h3>
+<h3 id="beyond-code"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-beyond-dark.svg">
+  <img src="assets/head-beyond-light.svg" alt="Beyond code" width="100%">
+</picture></h3>
 
 **Leadership &amp; outreach**
 - Cyber Security Ambassador under the Superintendent of Police, Thrissur
@@ -169,7 +184,10 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
 
 **Languages** — English · Malayalam · Hindi
 
-<h3 id="contact">Contact</h3>
+<h3 id="contact"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-contact-dark.svg">
+  <img src="assets/head-contact-light.svg" alt="Contact" width="100%">
+</picture></h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
