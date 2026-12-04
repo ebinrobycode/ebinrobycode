@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Ebin Roby — machine learning, full-stack and AI automation" width="100%">
+  <img src="assets/hero-light.svg" alt="Ebin Roby — machine learning, AI automation, vibe coder" width="100%">
 </picture>
 
 <p align="center">
   <a href="#projects">Projects</a> ·
-  <a href="#ai-in-the-loop">AI in the loop</a> ·
+  <a href="#vibe-coding">Vibe coding and AI automation</a> ·
   <a href="#skills">Skills</a> ·
   <a href="#beyond-code">Beyond code</a> ·
   <a href="#contact">Contact</a>
@@ -18,8 +18,9 @@
 
 ### About
 
-Diploma in Computer Software Engineering, focused on machine learning, backend
-development and cybersecurity. I like problems where the work isn't finished
+**Vibe coder, AI automation builder, machine learning engineer.** Diploma in
+Computer Software Engineering, focused on machine learning, backend development
+and cybersecurity. I like problems where the work isn't finished
 until someone can actually use the result — so most of my projects run the whole
 way from a dataset to a deployed API to a working interface.
 
@@ -29,14 +30,15 @@ Superintendent of Police, Thrissur.
 
 ---
 
-<h3 id="ai-in-the-loop">AI in the loop</h3>
+<h3 id="vibe-coding">⚡ Vibe coder, and an engineer about it</h3>
 
-I build **with** AI, and I build **things that use** AI — two different skills,
-and I care about both.
+**I vibe-code — deliberately, and fast.** AI writes the first version; I read
+every line, test it, and harden what survives. It is how I cover this much
+ground: trained models, a Django platform, a React dashboard and a
+zero-dependency Node server, all shipped and documented.
 
-**Shipping with AI assistance.** I prototype fast with AI in the loop — vibe-code
-the first version, then read every line, test it, and harden what survives.
-The judgement is in knowing which parts need rewriting: in
+The skill is not prompting. It is knowing which parts of generated code need
+rewriting by hand: in
 [Orbit](https://github.com/ebinrobycode/orbit-ai-workspace) the streaming parser
 and the credential handling are hand-written and tested precisely because that's
 where generated code quietly gets things wrong.
@@ -111,7 +113,7 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
 
 **ML & data** — scikit-learn · pandas · NumPy · Matplotlib · Seaborn · OpenCV · cross-validation, ROC-AUC and confusion-matrix evaluation · feature engineering · leakage-safe pipelines
 
-**AI & automation** — OpenAI, Anthropic and Gemini APIs · multi-provider adapters · streaming (SSE) responses and cancellation · prompt engineering · AI-assisted development workflows · scripted report and build pipelines
+**AI & automation** — vibe coding (AI-assisted development, reviewed and tested) · OpenAI, Anthropic and Gemini APIs · multi-provider adapters · streaming (SSE) responses and cancellation · prompt engineering · AI-assisted development workflows · scripted report and build pipelines
 
 **Backend** — FastAPI · Django · Express · Node.js standard library · REST and OpenAPI design · authentication and role-based access
 
@@ -160,3 +162,5 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
 </p>
 
 <p align="center"><sub>Kodakara, Thrissur, Kerala · open to opportunities in ML, backend, full-stack and AI automation</sub></p>
+
+<p align="center"><sub>Vibe coder — AI writes the draft, I ship the product</sub></p>

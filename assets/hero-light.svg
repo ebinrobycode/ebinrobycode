@@ -117,8 +117,8 @@
       <text x="258" y="196" fill="#1a7f37" text-anchor="middle">AI automation</text>
     </g>
     <g class="chip c3">
-      <rect x="330" y="176" width="92" height="30" rx="15" fill="#0969da" fill-opacity="0.12" stroke="#0969da" stroke-opacity="0.35"/>
-      <text x="376" y="196" fill="#0969da" text-anchor="middle">full-stack</text>
+      <rect x="330" y="176" width="104" height="30" rx="15" fill="#0969da" fill-opacity="0.12" stroke="#0969da" stroke-opacity="0.35"/>
+      <text x="382" y="196" fill="#0969da" text-anchor="middle">vibe coder</text>
     </g>
   </g>
 </svg>
