@@ -8,7 +8,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 PAD=40
-VER=r7   # bump on every rebuild: camo caches images by URL
+VER=r8   # bump on every rebuild: camo caches images by URL
 
 emit () {  # emit <outfile-stem> <template-file>
   local stem="$1" tpl="$2"
@@ -232,9 +232,9 @@ mkcat cat-stack "Full-stack and AI" 146 '<rect x="5" y="4" width="22" height="6"
 mkcat cat-data  "Front-end and data" 156 '<rect x="5" y="5" width="22" height="16" rx="2.5"/><path d="M10 16v-4M16 16v-7M22 16v-2"/>' -3
 
 # ─────────────────────────────── marquee ───────────────────────────────
-ROW="&#160;&#160;Python  ·  scikit-learn  ·  FastAPI  ·  Django  ·  React  ·  Node.js  ·  OpenAI  ·  Anthropic  ·  Gemini  ·  Power BI  ·  prompt engineering  ·  workflow automation  ·  "
+ROW="&#160;&#160;Python  ·  scikit-learn  ·  FastAPI  ·  Django  ·  React  ·  Node.js  ·  PostgreSQL  ·  Docker  ·  OpenAI  ·  Anthropic  ·  Gemini  ·  Power BI  ·  prompt engineering  ·  workflow automation  ·  "
 cat > "$TPL/marquee.svg" <<EOF
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="100%" height="72" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Python, scikit-learn, FastAPI, Django, React, Node.js, OpenAI, Anthropic, Gemini, Power BI, prompt engineering, workflow automation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="100%" height="72" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Python, scikit-learn, FastAPI, Django, React, Node.js, PostgreSQL, Docker, OpenAI, Anthropic, Gemini, Power BI, prompt engineering, workflow automation">
   <title>Toolchain</title>
   <defs>
     <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
@@ -359,7 +359,7 @@ mkring () {  # mkring <cx> <dash> <big> <small> <cls> <delay>
 EOF
 }
 cat > "$TPL/metrics.svg" <<EOF
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 196" width="100%" height="196" preserveAspectRatio="xMidYMid meet" role="img" aria-label="82.0 percent attrition model accuracy, 99.25 percent mushroom model accuracy, zero runtime dependencies in Orbit, 10 public projects">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 196" width="100%" height="196" preserveAspectRatio="xMidYMid meet" role="img" aria-label="82.0 percent attrition model accuracy, 99.25 percent mushroom model accuracy, zero runtime dependencies in Orbit, 12 public projects">
   <title>By the numbers</title>
   <defs>
     $LATOFACE
@@ -381,7 +381,7 @@ EOF
 mkring 142 195.8 "82.0%" "accuracy" ""   0s   "attrition model"
 mkring 354 237.0 "99.25%" "accuracy" d2  0.4s "mushroom model"
 mkring 566 238.8 "0" ""  d3 0.8s "deps in Orbit"
-mkring 778 238.8 "10" "" d4 1.2s "public projects"
+mkring 778 238.8 "12" "" d4 1.2s "public projects"
 cat >> "$TPL/metrics.svg" <<EOF
   </g>
   <g class="narrow" font-family=$FONTQ>

@@ -1,25 +1,25 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-r7.svg">
-  <img src="assets/hero-light-r7.svg" alt="Ebin Roby — machine learning, AI automation, vibe coder" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-r8.svg">
+  <img src="assets/hero-light-r8.svg" alt="Ebin Roby — machine learning, AI automation, vibe coder" width="100%">
 </picture>
 
 <p align="center">
-  <a href="#vibe-coding"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-vibe-dark-r7.svg"><img src="assets/nav-vibe-light-r7.svg" alt="Vibe coding and AI automation" width="175" height="28"></picture></a>
-  <a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-projects-dark-r7.svg"><img src="assets/nav-projects-light-r7.svg" alt="Projects" width="73" height="28"></picture></a>
-  <a href="#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-skills-dark-r7.svg"><img src="assets/nav-skills-light-r7.svg" alt="Skills" width="62" height="28"></picture></a>
-  <a href="#beyond-code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-beyond-dark-r7.svg"><img src="assets/nav-beyond-light-r7.svg" alt="Beyond code" width="91" height="28"></picture></a>
-  <a href="#activity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-activity-dark-r7.svg"><img src="assets/nav-activity-light-r7.svg" alt="Activity" width="73" height="28"></picture></a>
-  <a href="#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-contact-dark-r7.svg"><img src="assets/nav-contact-light-r7.svg" alt="Contact" width="70" height="28"></picture></a>
+  <a href="#vibe-coding"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-vibe-dark-r8.svg"><img src="assets/nav-vibe-light-r8.svg" alt="Vibe coding and AI automation" width="175" height="28"></picture></a>
+  <a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-projects-dark-r8.svg"><img src="assets/nav-projects-light-r8.svg" alt="Projects" width="73" height="28"></picture></a>
+  <a href="#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-skills-dark-r8.svg"><img src="assets/nav-skills-light-r8.svg" alt="Skills" width="62" height="28"></picture></a>
+  <a href="#beyond-code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-beyond-dark-r8.svg"><img src="assets/nav-beyond-light-r8.svg" alt="Beyond code" width="91" height="28"></picture></a>
+  <a href="#activity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-activity-dark-r8.svg"><img src="assets/nav-activity-light-r8.svg" alt="Activity" width="73" height="28"></picture></a>
+  <a href="#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-contact-dark-r8.svg"><img src="assets/nav-contact-light-r8.svg" alt="Contact" width="70" height="28"></picture></a>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark-r7.svg">
-  <img src="assets/marquee-light-r7.svg" alt="Python, scikit-learn, FastAPI, Django, React, Node.js, OpenAI, Anthropic, Gemini, Power BI, prompt engineering, workflow automation" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark-r8.svg">
+  <img src="assets/marquee-light-r8.svg" alt="Python, scikit-learn, FastAPI, Django, React, Node.js, OpenAI, Anthropic, Gemini, Power BI, prompt engineering, workflow automation" width="100%">
 </picture>
 
 <h3 id="about"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-about-dark-r7.svg">
-  <img src="assets/head-about-light-r7.svg" alt="About" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-about-dark-r8.svg">
+  <img src="assets/head-about-light-r8.svg" alt="About" width="100%">
 </picture></h3>
 
 **Vibe coder, AI automation builder, machine learning engineer.** Diploma in
@@ -33,18 +33,18 @@ in six government schools, and served as a Cyber Security Ambassador under the
 Superintendent of Police, Thrissur.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark-r7.svg">
-  <img src="assets/metrics-light-r7.svg" alt="82.0 percent attrition model accuracy, 99.25 percent mushroom model accuracy, zero runtime dependencies in Orbit, 10 public projects" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark-r8.svg">
+  <img src="assets/metrics-light-r8.svg" alt="82.0 percent attrition model accuracy, 99.25 percent mushroom model accuracy, zero runtime dependencies in Orbit, 10 public projects" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r7.svg">
-  <img src="assets/divider-light-r7.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r8.svg">
+  <img src="assets/divider-light-r8.svg" alt="" width="100%">
 </picture>
 
 <h3 id="vibe-coding"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-vibe-dark-r7.svg">
-  <img src="assets/head-vibe-light-r7.svg" alt="Vibe coder, and an engineer about it" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-vibe-dark-r8.svg">
+  <img src="assets/head-vibe-light-r8.svg" alt="Vibe coder, and an engineer about it" width="100%">
 </picture></h3>
 
 **I vibe-code — deliberately, and fast.** AI writes the first version; I read
@@ -58,8 +58,8 @@ the streaming parser and the credential handling are hand-written and tested
 precisely because that is where generated code quietly gets things wrong.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark-r7.svg">
-  <img src="assets/pipeline-light-r7.svg" alt="How I build: dataset, trained model, REST API, interface" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark-r8.svg">
+  <img src="assets/pipeline-light-r8.svg" alt="How I build: dataset, trained model, REST API, interface" width="100%">
 </picture>
 
 **Building AI into products.** Multi-provider LLM integration (OpenAI, Anthropic,
@@ -75,18 +75,18 @@ workflows, and prompt plumbing designed so a model's output is validated before
 anything downstream trusts it.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r7.svg">
-  <img src="assets/divider-light-r7.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r8.svg">
+  <img src="assets/divider-light-r8.svg" alt="" width="100%">
 </picture>
 
 <h3 id="projects"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-projects-dark-r7.svg">
-  <img src="assets/head-projects-light-r7.svg" alt="Projects" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-projects-dark-r8.svg">
+  <img src="assets/head-projects-light-r8.svg" alt="Projects" width="100%">
 </picture></h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-ml-dark-r7.svg">
-  <img src="assets/cat-ml-light-r7.svg" alt="Machine learning" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-ml-dark-r8.svg">
+  <img src="assets/cat-ml-light-r8.svg" alt="Machine learning" width="100%">
 </picture>
 
 **[Employee Attrition Prediction](https://github.com/ebinrobycode/employee-attrition-prediction)**
@@ -102,9 +102,13 @@ Face detection on uploaded photos using OpenCV's YuNet ONNX detector, with confi
 `OpenCV` `Streamlit` `ONNX`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-stack-dark-r7.svg">
-  <img src="assets/cat-stack-light-r7.svg" alt="Full-stack and AI" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-stack-dark-r8.svg">
+  <img src="assets/cat-stack-light-r8.svg" alt="Full-stack and AI" width="100%">
 </picture>
+
+**[Campus Connect](https://github.com/ebinrobycode/campus-connect)**
+College operations platform covering four desks at once: digital admissions with staff review and one-time temporary credentials, placement eligibility derived from CGPA and live backlogs, an inventory-aware campus store with pickup tokens, and queued PDF printing that counts pages server-side to price the job. HTTP-only session cookies, bcrypt hashing, rate limiting, audit logging and database-backed session invalidation; PostgreSQL migrations, an idempotent demo seed, and a Dockerised stack that CI builds on every push.
+`React 19` `Express 5` `PostgreSQL` `Docker`
 
 **[Orbit — local AI workspace](https://github.com/ebinrobycode/orbit-ai-workspace)**
 A **zero-dependency** Node.js server unifying chat, image and video generation across five AI providers. Hand-written streaming SSE parser that survives chunk-split frames, CRLF and UTF-8 characters split mid-byte; three provider wire formats normalised behind one interface; CSP, Host/Origin checks, session-token CSRF protection, atomic `0600` credential storage and real upstream cancellation.
@@ -119,8 +123,8 @@ Multi-role academic dashboard: Student, Teacher, Tutor and HOD each get their ow
 `React` `Express` `Recharts`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-data-dark-r7.svg">
-  <img src="assets/cat-data-light-r7.svg" alt="Front-end and data" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-data-dark-r8.svg">
+  <img src="assets/cat-data-light-r8.svg" alt="Front-end and data" width="100%">
 </picture>
 
 **[ElectroVista Power BI pack](https://github.com/ebinrobycode/electrovista-powerbi-analytics)**
@@ -139,14 +143,18 @@ Indian legal-help assistant: a keyword-routed guidance engine that answers in nu
 The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written game loop with delta timing, sprites rasterised from ASCII maps, particle effects and a local leaderboard. No frameworks, no image assets.
 `Vanilla JS` `Canvas`
 
+**[Built Space](https://github.com/ebinrobycode/built-space-website)** · [live](https://ebinrobycode.github.io/built-space-website/)
+Studio site for an architecture practice. A scroll-driven single page: projects ride a rail that moves sideways as you scroll down, with a custom cursor, film grain and parallax photography over an oversized Didone headline. No build step and no dependencies — the whole thing is one HTML file, one stylesheet and one script.
+`Vanilla JS` `CSS` `GitHub Pages`
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r7.svg">
-  <img src="assets/divider-light-r7.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r8.svg">
+  <img src="assets/divider-light-r8.svg" alt="" width="100%">
 </picture>
 
 <h3 id="skills"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-skills-dark-r7.svg">
-  <img src="assets/head-skills-light-r7.svg" alt="Skills" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-skills-dark-r8.svg">
+  <img src="assets/head-skills-light-r8.svg" alt="Skills" width="100%">
 </picture></h3>
 
 **Languages** — Python · JavaScript (ES6+) · Java · C · C++ · PHP · SQL · DAX · HTML/CSS
@@ -166,13 +174,13 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
 **Tools** — Git · GitHub · VS Code · Streamlit · SQLite · MS Office · Google Workspace
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r7.svg">
-  <img src="assets/divider-light-r7.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r8.svg">
+  <img src="assets/divider-light-r8.svg" alt="" width="100%">
 </picture>
 
 <h3 id="beyond-code"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-beyond-dark-r7.svg">
-  <img src="assets/head-beyond-light-r7.svg" alt="Beyond code" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-beyond-dark-r8.svg">
+  <img src="assets/head-beyond-light-r8.svg" alt="Beyond code" width="100%">
 </picture></h3>
 
 **Leadership &amp; outreach**
@@ -195,13 +203,13 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
 **Languages** — English · Malayalam · Hindi
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r7.svg">
-  <img src="assets/divider-light-r7.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-r8.svg">
+  <img src="assets/divider-light-r8.svg" alt="" width="100%">
 </picture>
 
 <h3 id="activity"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-activity-dark-r7.svg">
-  <img src="assets/head-activity-light-r7.svg" alt="Activity" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-activity-dark-r8.svg">
+  <img src="assets/head-activity-light-r8.svg" alt="Activity" width="100%">
 </picture></h3>
 
 <picture>
@@ -224,34 +232,34 @@ The Chrome dino game rebuilt from scratch on an HTML5 canvas — hand-written ga
 <sub>The card above is rebuilt daily from the GitHub API by <a href="assets/gh-stats.mjs">a script in this repository</a>; the streak comes from <a href="https://github.com/DenverCoder1/github-readme-streak-stats">streak-stats</a>, and the contribution snake is regenerated every six hours by a GitHub Action here.</sub>
 
 <h3 id="contact"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-contact-dark-r7.svg">
-  <img src="assets/head-contact-light-r7.svg" alt="Contact" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-contact-dark-r8.svg">
+  <img src="assets/head-contact-light-r8.svg" alt="Contact" width="100%">
 </picture></h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark-r7.svg">
-  <img src="assets/footer-light-r7.svg" alt="Open to opportunities in machine learning, backend, full-stack and AI automation — Kodakara, Thrissur, Kerala" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark-r8.svg">
+  <img src="assets/footer-light-r8.svg" alt="Open to opportunities in machine learning, backend, full-stack and AI automation — Kodakara, Thrissur, Kerala" width="100%">
 </picture>
 
 <p align="center">
   <a href="mailto:ebin.official@gmail.com" title="Email">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/icon-email-dark-r7.svg">
-      <img src="assets/icon-email-light-r7.svg" alt="Email" width="78" height="78">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icon-email-dark-r8.svg">
+      <img src="assets/icon-email-light-r8.svg" alt="Email" width="78" height="78">
     </picture>
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/ebin-roby/" title="LinkedIn">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/icon-linkedin-dark-r7.svg">
-      <img src="assets/icon-linkedin-light-r7.svg" alt="LinkedIn" width="78" height="78">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icon-linkedin-dark-r8.svg">
+      <img src="assets/icon-linkedin-light-r8.svg" alt="LinkedIn" width="78" height="78">
     </picture>
   </a>
   &nbsp;
   <a href="https://github.com/ebinrobycode" title="GitHub">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/icon-github-dark-r7.svg">
-      <img src="assets/icon-github-light-r7.svg" alt="GitHub" width="78" height="78">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icon-github-dark-r8.svg">
+      <img src="assets/icon-github-light-r8.svg" alt="GitHub" width="78" height="78">
     </picture>
   </a>
 </p>
