@@ -213,8 +213,8 @@ Studio site for an architecture practice. A scroll-driven single page: projects 
 </picture></h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/gh-stats-dark-20261219-23.svg">
-  <img src="assets/gh-stats-light-20261219-23.svg" alt="GitHub at a glance: public repositories, code published, languages in use, last push, and projects by language" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gh-stats-dark-20261220-24.svg">
+  <img src="assets/gh-stats-light-20261220-24.svg" alt="GitHub at a glance: public repositories, code published, languages in use, last push, and projects by language" width="100%">
 </picture>
 
 <p align="center">
